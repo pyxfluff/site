@@ -58,7 +58,7 @@ body {
                     background-color: variables.$bg;
                     border-radius: 18px;
                     overflow: visible;
-                    border: 1px solid rgb(40, 40, 40);
+                    //border: 1px solid rgb(40, 40, 40);
 
                     margin-bottom: 10%;
 
@@ -138,7 +138,7 @@ body {
 
                 .button-list {
                     .buttons {
-                        border: 1px solid rgb(40, 40, 40);
+                        //border: 1px solid rgb(40, 40, 40);
                         border-radius: 18px;
                     }
 
@@ -212,7 +212,7 @@ body {
 
                         background: variables.$bg;
                         padding: 7px;
-                        border: 1px solid rgb(40, 40, 40);
+                        //border: 1px solid rgb(40, 40, 40);
                         border-radius: 18px;
                         color: variables.$button-fg-text !important;
                         transition: all 0.2s linear;
@@ -247,7 +247,7 @@ body {
         #iipython-webring {
             --webring-border-radius: 16px;
             --webring-backdrop-filter: blur(1rem);
-            
+
             right: 10px;
             bottom: 10px;
             position: absolute;
