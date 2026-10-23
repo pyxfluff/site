@@ -117,8 +117,6 @@
     }
 
     lucide.createIcons();
-
-    throw("idk man fuck you")
   } catch (e) {
     window.location.assign(`/status?e=${e}`)
   }
