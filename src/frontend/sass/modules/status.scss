@@ -54,8 +54,16 @@
 
         .status-ticks {
             display: flex;
-            gap: 2px;
             height: 35px;
+            &:not(.provisional) {
+                gap: 2px;
+            }
+
+            &.provisional {
+                div {
+                    border-radius: 0 !important;
+                }
+            }
 
             .tick {
                 flex: 1;
@@ -69,6 +77,10 @@
 
                 &.down {
                     background-color: variables.$error;
+                }
+
+                &.provisional {
+                    background-color: rgb(149, 149, 149);
                 }
 
                 &:first-child {

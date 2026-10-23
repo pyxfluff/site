@@ -82,7 +82,18 @@ async def projects(request: Request):
 
 
 @app.get("/status", response_class=HTMLResponse)
-async def status(request: Request):
+async def status(request: Request, e: str = ""):
+    if e != "":
+        return render(
+            request,
+            "exceptions/500",
+            {
+                "exception_reason": f"""
+                Something went wrong while rendering the status page, likely due to an upstream kuma error. {e}"""
+            },
+            status=503
+        )
+        
     return render(request, "status")
 
 
