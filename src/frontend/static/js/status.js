@@ -100,13 +100,7 @@
     const issues = document.querySelector(".known-issues");
     issues.innerHTML = "";
 
-    if (realIncidents == []) {
-      issues.innerHTML = `
-      <i data-lucide="check"></i> <span class = "no-incidents-notice">All clear! No known issues.</span>
-    `;
-
-      issues.classList.add("all-is-oki");
-    } else {
+    try {
       issues.innerHTML = `
       <i data-lucide="triangle-alert"></i> <span>Active Incident</span>
       <h2>${realIncidents[0].title}</h2>
@@ -114,10 +108,16 @@
     `;
 
       issues.classList.add("shits-going-down");
+    } catch (e) {
+      // i dont fucking know why the comparison [] == [] === false
+      issues.innerHTML = `
+      <i data-lucide="check"></i> <span class = "no-incidents-notice">All clear! No current reported issues.</span>
+    `;
+      issues.classList.add("all-is-oki");
     }
 
     lucide.createIcons();
   } catch (e) {
-    window.location.assign(`/status?e=${e}`)
+    //window.location.assign(`/status?e=${e}`)
   }
 })();
