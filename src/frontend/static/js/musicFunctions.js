@@ -2,7 +2,7 @@
 
 const enableMusicPull = true;
 
-const apiKey = "63ee7f19c3ed5f781dcf7c810e5e6913";
+var lastFmKey = "63ee7f19c3ed5f781dcf7c810e5e6913";
 
 if (typeof MicroModal !== "undefined") {
   MicroModal.init({
@@ -132,10 +132,10 @@ const initMusicPage = async () => {
   try {
     const [tracksRes, albumsRes] = await Promise.all([
       fetch(
-        `https://ws.audioscrobbler.com/2.0/?method=user.gettoptracks&user=pyxfluff&api_key=${apiKey}&format=json&limit=10&period=1month`
+        `https://ws.audioscrobbler.com/2.0/?method=user.gettoptracks&user=pyxfluff&api_key=${lastFmKey}&format=json&limit=10&period=1month`
       ),
       fetch(
-        `https://ws.audioscrobbler.com/2.0/?method=user.gettopalbums&user=pyxfluff&api_key=${apiKey}&format=json&limit=10&period=1month`
+        `https://ws.audioscrobbler.com/2.0/?method=user.gettopalbums&user=pyxfluff&api_key=${lastFmKey}&format=json&limit=10&period=1month`
       )
     ]);
 
