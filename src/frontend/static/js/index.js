@@ -2,6 +2,7 @@
 
 let x = false;
 let priorListener = null;
+const apiKey = "63ee7f19c3ed5f781dcf7c810e5e6913";
 
 window.enableMusicPull = true;
 window.phrases = [
@@ -35,7 +36,7 @@ window.mobileCheck = () => {
 
 async function setRecentlyPlaying() {
   let res = await fetch(
-    "https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&user=pyxfluff&api_key=974a5ebc077564f72bd639d122479d4b&limit=1&page=1&format=json"
+    `https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&user=pyxfluff&api_key=${apiKey}&limit=1&page=1&format=json`
   );
 
   let track = (await res.json()).recenttracks.track[0];

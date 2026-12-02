@@ -130,10 +130,10 @@ const initMusicPage = async () => {
   try {
     const [tracksRes, albumsRes] = await Promise.all([
       fetch(
-        "https://ws.audioscrobbler.com/2.0/?method=user.gettoptracks&user=pyxfluff&api_key=974a5ebc077564f72bd639d122479d4b&format=json&limit=10&period=1month"
+        `https://ws.audioscrobbler.com/2.0/?method=user.gettoptracks&user=pyxfluff&api_key=${apiKey}&format=json&limit=10&period=1month`
       ),
       fetch(
-        "https://ws.audioscrobbler.com/2.0/?method=user.gettopalbums&user=pyxfluff&api_key=974a5ebc077564f72bd639d122479d4b&format=json&limit=10&period=1month"
+        `https://ws.audioscrobbler.com/2.0/?method=user.gettopalbums&user=pyxfluff&api_key=${apiKey}&format=json&limit=10&period=1month`
       )
     ]);
 
