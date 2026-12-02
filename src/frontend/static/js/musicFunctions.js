@@ -2,6 +2,8 @@
 
 const enableMusicPull = true;
 
+const apiKey = "63ee7f19c3ed5f781dcf7c810e5e6913";
+
 if (typeof MicroModal !== "undefined") {
   MicroModal.init({
     awaitOpenAnimation: true,

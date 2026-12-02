@@ -2,6 +2,7 @@
 
 let x = false;
 let priorListener = null;
+
 const apiKey = "63ee7f19c3ed5f781dcf7c810e5e6913";
 
 window.enableMusicPull = true;
